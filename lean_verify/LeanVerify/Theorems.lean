@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms lemur_arbiter_runtime_reentrancy_blocked
+#print axioms lemur_arbiter_runtime_underpaid_rejected
+#print axioms lemur_arbiter_runtime_zero_owner_rejected
+#print axioms lemur_arbiter_runtime_mint_preserves_cap
+#print axioms lemur_arbiter_runtime_mint_conserves_supply_diff
+end LeanVerify
